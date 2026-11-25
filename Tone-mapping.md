@@ -6,6 +6,8 @@ HDR films are mastered for screens far brighter than most projectors and many TV
 - **Gentle changes:** the curve moves smoothly between scenes, and every setting change ramps in.
 
 ## The main controls
+![The Picture tab with the main controls](images/tone-mapping.jpg)
+
 At the tuned picture every control sits in the middle of its slider.
 
 | Control | What it changes |

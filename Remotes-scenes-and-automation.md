@@ -1,5 +1,7 @@
 ## The Fire TV remote
-The on-screen menu has every control-page setting. The Cube's own **Settings › Tesseract VP** page shows them full screen.
+The on-screen menu has every control-page setting. The Cube's own **Settings › Tesseract VP** page shows them full screen:
+
+![The settings page on the Cube](images/tv-settings.jpg)
 
 ## HDMI-CEC devices
 **Input & Output › Devices** shows your HDMI chain in signal order, with each device's power, name and input, and the receiver's volume.
@@ -10,6 +12,8 @@ The on-screen menu has every control-page setting. The Cube's own **Settings ›
 Setup's **Display & control › HDMI-CEC devices** sets the same rules.
 
 ## Launcher
+![The Tesseract VP launcher](images/launcher.jpg)
+
 Tesseract VP's own home screen: the glowing cube with the Cube's name, a clock, your HDMI devices, your apps, a **Last played** strip and one **Settings** tile for everything. Amazon's home stays one tile away. Choose it in Setup (**Install**, or **Manage › Launcher**).
 
 ## Phone app

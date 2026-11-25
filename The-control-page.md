@@ -38,6 +38,11 @@ Presets you save, profiles that load by themselves for Game, HDMI, Film, Video a
 ## Info
 What the Cube is doing right now, with the **health line**: the last update, restart or problem and what to do next. Copy it into any problem report.
 
+## On a phone
+<img src="images/phone.jpg" alt="The control page on a phone" width="300">
+
+The same page stacks into one column, with the pages along the bottom. The phone app opens it for each Cube it finds.
+
 ## Shortcuts
 - **Search** (the magnifier) finds any setting by name.
 - The **i** beside a setting explains it; the **↺** puts it back to its default.
