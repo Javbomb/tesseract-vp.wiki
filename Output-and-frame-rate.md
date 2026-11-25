@@ -13,7 +13,7 @@ Everything here is on the control page under **Input & Output**.
 - **Colour detail out, Colour format, Bit depth:** **Best** sends the most the HDMI link can carry: 4:4:4 12-bit for films, lowered automatically where HDMI 2.0 runs out of room. The **HDMI link** card shows what is used and what is left.
 
 ## Scaling
-- **Upscaling** (1080p and smaller to 4K): Lanczos 4 by default; Lanczos 3, Bicubic, Soft and the super-scaler are there too. It runs in the video hardware.
+- **Upscaling** (1080p and smaller to 4K): Fire OS's own scaler. A choice of sharper upscalers is on the roadmap.
 - **Chroma upsampling:** smooth, for 4K films' colour.
 - **Kodi colour upgrade:** rebuilds full 4:4:4 colour for Kodi's 1080p and smaller films on the Cube's GPU.
 
