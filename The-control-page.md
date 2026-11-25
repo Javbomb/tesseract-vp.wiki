@@ -11,7 +11,7 @@ Open `http://<cube-address>:8090/` in any browser on your network: a laptop, tab
 ## Tone Mapping
 ![Tone Mapping page during a film](images/tone-mapping.jpg)
 
-**Picture** holds your screen's peak and the four main controls; **Adaptation speed** sets how quickly the curve follows the film; **Advanced** holds the fine controls. **Pinned** is your own short list: pin any setting to it. See [[Tone mapping|Tone-mapping]].
+**Picture** holds your screen's peak and the eight main controls; **Adaptation speed** sets how quickly the curve follows the film; **Advanced** holds the fine controls. **Pinned** is your own short list: pin any setting to it. See [[Tone mapping|Tone-mapping]].
 
 ## Aspect
 Black bar detection, Fill, scope zoom, anamorphic lenses, masking and subtitles. See [[Aspect and masking|Aspect-and-masking]].

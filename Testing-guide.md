@@ -24,7 +24,7 @@ Tick off what you can, with whatever you have.
 - [ ] Bright scenes: do highlights keep detail without looking flat?
 - [ ] Dark scenes: is shadow detail there, and blacks still black?
 - [ ] Scene cuts: any flash, pumping or flicker?
-- [ ] Try **Brightness, Punch, Highlights and Shadows** at a few values.
+- [ ] Try the picture controls (**Brightness, Punch, Highlights, Highlight colour, Shadows, Depth, White-hot**) at a few values.
 
 **Aspect**
 - [ ] A scope (2.39:1) film, and one that changes shape (IMAX scenes). Is each change met on time?

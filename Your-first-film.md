@@ -32,4 +32,4 @@ Open the control page (`http://<cube-address>:8090/`) on a phone, tablet or lapt
 - **On screen now**: the picture, with clipped or crushed areas marked if you tick them;
 - the **waveform** and the **tone curve**, so every change you make shows at once.
 
-The four main picture controls, **Brightness, Punch, Highlights and Shadows**, are at 0 for the tuned picture. See [[Tone mapping|Tone-mapping]].
+The picture controls (Brightness, Punch, Highlights, Highlight colour, Shadows, Depth, White-hot and Clip guard) all sit in the middle for the tuned picture. See [[Tone mapping|Tone-mapping]].

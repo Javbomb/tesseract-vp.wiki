@@ -1,8 +1,8 @@
-Last updated for Stable **20261126**.
+Last updated for Stable **20261126-4784811**.
 
 ## Being worked on
-- **Netflix may stream in HD after leaving a switched film.** If Tesseract VP switched a Netflix film's frame rate, leaving it (Home or another app) could interrupt Netflix's copy protection and make it stream in HD (1080p) for a while. Netflix also picks an HD stream on its own for some titles and starts, so an HD stream isn't always this. It needs **Match the film** on and the film actually switched, so it's most likely with **Always try** or **24p at launch**, through an AV receiver. It clears by itself. Until the fix reaches Stable, if it bothers you, set Setup's **Display & control › Netflix frame-rate matching** to **Off** (Netflix then stays at the usual rate). Fixed in the nightly from 26 November. Disney+ isn't affected.
-- **Netflix frame rate through slower AV receivers.** On **Auto**, Netflix stays at the usual rate through some receivers. Use **24p at launch** to get 23.976 for most films on any receiver. Setting the right rate before every film starts, on every receiver, is next on the roadmap.
+- **Netflix sometimes streams in HD (1080p).** Netflix picks an HD stream on its own for some titles and starts, even with no frame-rate switching. If a film you expect in 4K plays in HD, try starting it again.
+- **Netflix frame rate through slower AV receivers.** On **Auto**, Netflix stays at the usual rate through some receivers. Use **24p at launch** to get 23.976 for most films on slower receivers too. Setting the right rate before every film starts, on more receivers, is next on the roadmap.
 
 ## Limits of the hardware
 - **The HDMI input** takes HDR10 and SDR. Dolby Vision and HLG from a console aren't supported.

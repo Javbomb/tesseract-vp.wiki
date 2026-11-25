@@ -23,10 +23,10 @@ Everything here is on the control page under **Input & Output**.
 ### Netflix and AV receivers
 After a frame-rate change, the HDMI link has to re-check its copy protection. Netflix checks it again on its own and, through some slower AV receivers, that check can fail. **Netflix: match the film** chooses what to do:
 - **Auto** (default): switches where the HDMI handshake is quick, and stays at the usual rate through slower receivers.
-- **24p at launch:** sets 23.976 as Netflix opens, before any film starts. Works through any receiver; most Netflix films are 23.976.
+- **24p at launch:** sets 23.976 as Netflix opens, before any film starts. Works through slower receivers too; most Netflix films are 23.976.
 - **Always try:** always switches. Through a slow receiver Netflix may show its error and play in HD for a while.
 
-Disney+ and the other apps switch on every chain.
+Disney+ and the other apps switched on every chain we tested.
 
 ## Dolby Vision titles
 See [[Dolby Vision and FEL|Dolby-Vision-and-FEL]].
