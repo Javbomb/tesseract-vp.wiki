@@ -1,5 +1,3 @@
-# Remotes, scenes and automation
-
 ## The Fire TV remote
 The on-screen menu has every control-page setting. The Cube's own **Settings › Tesseract VP** page shows them full screen.
 

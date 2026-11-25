@@ -1,5 +1,3 @@
-# Aspect and masking
-
 Control page: **Aspect**.
 
 ## Black bars

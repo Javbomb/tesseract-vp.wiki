@@ -1,5 +1,3 @@
-# Known issues
-
 Last updated for Stable **20261126**.
 
 ## Being worked on

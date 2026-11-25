@@ -1,5 +1,3 @@
-# Your first film
-
 Five settings decide most of the picture. Setup's **Display & control › Set up for the display** sets them all at once; you can also change each one on the control page.
 
 ## 1. Your screen's peak brightness

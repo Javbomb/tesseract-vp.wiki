@@ -1,5 +1,3 @@
-# Games and the HDMI input
-
 The Cube's HDMI input takes a console or another player, and Tesseract VP tone maps it live.
 
 - **HDR10 consoles:** each frame gets a curve made from that frame.

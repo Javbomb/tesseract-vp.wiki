@@ -1,5 +1,3 @@
-# Tone mapping
-
 HDR films are mastered for screens far brighter than most projectors and many TVs. Tesseract VP measures every frame and gives it its own curve, so the film fits your screen's real peak:
 - **Shadows and mid-tones stay as mastered.** Only light your screen can't show is brought into range.
 - **Highlights keep their shape** right up to your screen's peak, and colours keep their hue.

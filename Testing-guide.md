@@ -1,5 +1,3 @@
-# Testing guide
-
 Thank you for testing Tesseract VP. This page lists what is most useful to try. Report anything odd as an [issue](https://github.com/Javbomb/tesseract-vp/issues/new/choose); one issue per problem helps.
 
 ## Before you start

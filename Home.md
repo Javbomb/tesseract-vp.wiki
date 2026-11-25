@@ -1,5 +1,3 @@
-# Tesseract VP wiki
-
 **Tesseract VP turns a Fire TV Cube (3rd generation) into an HDR video processor.** Every HDR picture is tone mapped to your display's real brightness, frame by frame. That covers Netflix, Disney+, YouTube, Kodi and the Cube's HDMI input. It is built for projectors and other displays that can't reach HDR brightness.
 
 The current Stable release is **20261126**: [download it](https://github.com/Javbomb/tesseract-vp/releases/tag/stable).

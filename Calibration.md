@@ -1,5 +1,3 @@
-# Calibration
-
 Control page: **Calibration**. There are two sets, **HDR** and **SDR**, each picked by what is playing; the card at the top shows which is in use.
 
 ## Levels and white balance

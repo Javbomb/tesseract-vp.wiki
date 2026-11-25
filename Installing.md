@@ -1,5 +1,3 @@
-# Installing
-
 ## What you need
 - A **Fire TV Cube, 3rd generation** (model AFTGAZL). Other Fire TV devices aren't supported.
 - The Cube **unlocked and rooted** (Magisk). Tesseract VP Setup can run the community unlock for you, or install straight onto a Cube that is already rooted.

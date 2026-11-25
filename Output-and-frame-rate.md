@@ -1,5 +1,3 @@
-# Output and frame rate
-
 Everything here is on the control page under **Input & Output**.
 
 ## HDR out

@@ -1,5 +1,3 @@
-# Troubleshooting
-
 Start with the **health line** on the control page's **Info** tab: it names the last update, restart or problem and what to do next.
 
 ## The control page won't open

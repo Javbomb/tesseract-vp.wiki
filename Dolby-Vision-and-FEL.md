@@ -1,5 +1,3 @@
-# Dolby Vision and FEL
-
 ## Dolby Vision titles from apps and Kodi
 **Input & Output › Output › Dolby Vision titles** chooses what happens to a Dolby Vision film:
 - **As HDR10 (ours):** Tesseract VP's own tone mapping of the film's HDR10 base. The default, and the right choice for projectors.

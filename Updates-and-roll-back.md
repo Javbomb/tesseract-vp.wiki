@@ -1,5 +1,3 @@
-# Updates and roll back
-
 ## Channels
 - **Stable:** tested releases. A Cube checks once a day and tells you when one is ready. It never installs one by itself.
 - **Nightly:** the newest builds, checked only when you ask. For testers who want fixes first.

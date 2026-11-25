@@ -1,5 +1,3 @@
-# Sound
-
 ## Lossless audio
 Tesseract VP sends **Dolby TrueHD Atmos, DTS-HD Master Audio and DTS:X** to your AV receiver untouched, bitstreamed. Dolby Atmos from Netflix and Disney+ (Dolby Digital Plus) reaches the receiver as Atmos. It is built in: nothing else to install, and it updates with Tesseract VP.
 

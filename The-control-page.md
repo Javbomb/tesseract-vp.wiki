@@ -1,5 +1,3 @@
-# The control page
-
 Open `http://<cube-address>:8090/` in any browser on your network: a laptop, tablet or phone. The same settings are on the Fire TV remote (the on-screen menu) and on a full-screen settings page on the Cube itself (**Settings › Tesseract VP**).
 
 ## Always in view
