@@ -1,10 +1,10 @@
-Last updated for Stable **20261126-9f3d58f**.
+Last updated for Stable **20261126-920300e**.
 
 ## Fixed
-- **Green lines on video below 4K** (the start of Netflix and Disney+ films, menu trailers, Netflix HD streams), in builds before 20261126-9f3d58f. Fixed: update to the current Stable.
+- **Green lines on video below 4K** (the start of Netflix and Disney+ films, menu trailers, Netflix HD streams), in builds before 20261126-920300e. Fixed: update to the current Stable.
 
 ## Being worked on
-- **Netflix sometimes streams in HD (1080p).** Netflix picks an HD stream on its own for some titles and starts, even with no frame-rate switching. If a film you expect in 4K plays in HD, try starting it again. On the first Stable (20261126-b8c0e98), leaving a Netflix film whose frame rate was switched could also keep Netflix in HD for up to about an hour. Update to the current Stable.
+- **Netflix sometimes streams in HD (1080p).** Netflix picks an HD stream on its own for some titles and starts, even with no frame-rate switching. If a film you expect in 4K plays in HD, try starting it again. On the first Stable (20261126-b8c0e98), leaving a Netflix film whose frame rate was switched could also keep Netflix in HD for up to about an hour; update to the current Stable, which fixes it.
 - **Netflix frame rate through slower AV receivers.** On **Auto**, Netflix stays at the usual rate through some receivers. Use **24p at launch** to get 23.976 for most films on slower receivers too. Setting the right rate before every film starts, on more receivers, is next on the roadmap.
 
 ## Limits of the hardware

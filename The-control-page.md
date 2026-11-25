@@ -19,7 +19,7 @@ Black bar detection, Fill, scope zoom, anamorphic lenses, masking and subtitles.
 ## Input & Output
 ![Input & Output page](images/input-output.jpg)
 
-- **Output:** HDR out, resolution, colour space, display gamut, range, colour detail and bit depth, chroma upsampling, and what to do with Dolby Vision titles.
+- **Output:** HDR out, resolution, colour space, display gamut, range, colour detail and bit depth, upscaling, and what to do with Dolby Vision titles.
 - **Frame rate:** Match the film, and Netflix's own setting.
 - **HDMI input:** low latency, genlock and the input's EDID.
 - **Devices:** every HDMI-CEC device in your chain, with power, input and volume.
