@@ -1,0 +1,1 @@
+Tesseract VP is an independent project, not affiliated with or endorsed by Amazon or Dolby. Unlocking a Fire TV Cube is at your own risk and may void its warranty. · [Releases](https://github.com/Javbomb/tesseract-vp/releases) · [Roadmap](https://github.com/Javbomb/tesseract-vp/blob/main/ROADMAP.md) · [Issues](https://github.com/Javbomb/tesseract-vp/issues)
