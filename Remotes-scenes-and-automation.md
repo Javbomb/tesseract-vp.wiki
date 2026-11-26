@@ -21,7 +21,7 @@ Its **Settings** tile opens one screen of tiles: the full-screen Tesseract VP pa
 Tesseract VP's own home screen: the glowing cube with the Cube's name, a clock, your HDMI devices, your apps, a **Last played** strip and one **Settings** tile for everything. Amazon's home stays one tile away. Choose it in Setup (**Install**, or **Manage › Launcher**).
 
 ## Phone app
-An Android app (in the release zip, `files/cubevp-remote.apk`) finds every Tesseract VP on your Wi-Fi: tap one for its control page, long-press for the on-screen menu.
+An Android app finds every Tesseract VP on your Wi-Fi. To install it, open **[Tesseract-VP-Remote.apk](https://github.com/Javbomb/tesseract-vp/releases/download/stable/Tesseract-VP-Remote.apk)** on the phone, allow your browser to install apps when Android asks, and install it. Then: tap one for its control page, long-press for the on-screen menu.
 - **One-tap scenes:** for example *Movie night* wakes the projector and receiver, picks the input and dims the lights; *Off* puts it all to sleep. From the app, a home-screen widget or a quick-settings tile.
 - **Problem alerts** (off unless you turn them on): one quiet notification if a Tesseract VP is offline while you're home, an update fails, or it had to restart.
 
