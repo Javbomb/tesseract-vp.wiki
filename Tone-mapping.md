@@ -30,6 +30,8 @@ Each slider's ends are labelled on the control page.
 How quickly the curve follows the film. Normal speed (1.00×) suits almost everything; slower is calmer in films with fast flashing light.
 
 ## Advanced
+![Tone Mapping › Advanced during a film: what the measurement ignores, the auto black floor and what this frame's curve is fitted to](images/tone-advanced.jpg)
+
 - **Highlight colour:** how much very bright, saturated colours are softened toward white as they reach the peak.
 - **Auto black floor:** corrects films mastered with raised blacks, learned over the whole title so night or foggy scenes stay as graded.
 - Further fine controls behind each main one (**Detail** view).

@@ -1,6 +1,8 @@
 Everything here is on the control page under **Input & Output**.
 
 ## HDR out
+![Input & Output › Output during a film: HDR out, resolution, colour space, gamut, range, colour detail and scaling, with the HDMI link beside them](images/input-output.jpg)
+
 - **SDR, tone mapped:** the usual choice for projectors.
 - **HDR10, tone mapped to the peak:** for TVs that are brighter in their HDR mode. Menus and subtitles are converted in at the right brightness.
 - **HDR passthrough:** no tone mapping.
@@ -16,6 +18,8 @@ Everything here is on the control page under **Input & Output**.
 - **Upscaling** (1080p and smaller to 4K): Lanczos 4 by default; Lanczos 3, Bicubic, Soft and the super-scaler are there too. It runs in the video hardware.
 - **Chroma upsampling:** smooth, for 4K films' colour.
 - **Kodi colour upgrade:** rebuilds full 4:4:4 colour for Kodi's 1080p and smaller films on the Cube's GPU.
+
+![The same settings on the Cube's own full-screen page, worked with the remote](images/tv-output.jpg)
 
 ## Match the film's frame rate
 **Frame rate › Refresh rate: Match the film** plays each film at its own rate: 23.976, 24, 25, 29.97, 50 or 59.94. 23.976 and 24 are told apart. Streaming apps are included, with the sound kept through the switch.

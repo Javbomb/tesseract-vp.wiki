@@ -1,9 +1,13 @@
 ## The Fire TV remote
+![The on-screen menu over a 4K HDR10 film, captured from the projector's input](images/overlay-projector.jpg)
+
 The on-screen menu has every control-page setting. The Cube's own **Settings › Tesseract VP** page shows them full screen:
 
 ![The settings page on the Cube](images/tv-settings.jpg)
 
 ## HDMI-CEC devices
+![Input & Output › Devices: the HDMI chain in signal order, what each device answers, and the power, input and volume rules](images/devices.jpg)
+
 **Input & Output › Devices** shows your HDMI chain in signal order, with each device's power, name and input, and the receiver's volume.
 - One press of the remote's power button wakes or sleeps the display and receiver with the Cube.
 - **Nothing wakes by itself:** the display and receiver turn on for a remote press or a scene, never because the Cube woke on its own.

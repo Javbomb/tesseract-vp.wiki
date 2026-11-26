@@ -1,6 +1,8 @@
 Control page: **Calibration**. There are two sets, **HDR** and **SDR**, each picked by what is playing; the card at the top shows which is in use.
 
 ## Levels and white balance
+![Calibration during a film: levels and white balance, test patterns, the greyscale as sent and each colour's response](images/calibration.jpg)
+
 - **Black level, White level, Gamma.**
 - **White balance:** red, green and blue **gain** for the bright end and **offset** near black.
 

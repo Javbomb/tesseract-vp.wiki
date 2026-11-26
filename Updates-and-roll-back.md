@@ -3,6 +3,8 @@
 - **Nightly:** the newest builds, checked only when you ask. For testers who want fixes first.
 
 ## Updating
+![Updates on the Cube itself: the version installed, Stable or Nightly, and Check now](images/tv-updates.jpg)
+
 On the control page, **Profiles › Updates**: choose the channel, then **Check now** and **Update**. Restart the Cube when it asks (some updates need it). The same is on the Cube's **Settings › Tesseract VP** page and in Setup (**Manage › Check for updates**).
 
 Updates keep what you installed up to date too, such as Kodi FEL's helper and lossless audio. Your settings, presets and calibration are kept.
