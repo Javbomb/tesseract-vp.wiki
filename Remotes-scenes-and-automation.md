@@ -14,6 +14,10 @@ Setup's **Display & control › HDMI-CEC devices** sets the same rules.
 ## Launcher
 ![The Tesseract VP launcher](images/launcher.jpg)
 
+Its **Settings** tile opens one screen of tiles: the full-screen Tesseract VP page, the quick menu, the overlay, the home row, HDMI devices, Fire TV settings, Amazon's home and the control page's address.
+
+![The launcher's Settings](images/launcher-settings.jpg)
+
 Tesseract VP's own home screen: the glowing cube with the Cube's name, a clock, your HDMI devices, your apps, a **Last played** strip and one **Settings** tile for everything. Amazon's home stays one tile away. Choose it in Setup (**Install**, or **Manage › Launcher**).
 
 ## Phone app
