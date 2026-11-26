@@ -15,7 +15,7 @@ They work in the Cube's output, held for every source and the menus, in steps fi
 Each set takes its own **3D LUT** and a **greyscale and gamma table** in front of it. Upload them under **Calibration software and LUTs**, and remove them there.
 
 ## Calibration software
-Calman, HCFR, DisplayCAL and ColourSpace can drive the Cube's patterns directly. Open **Calibration software and LUTs** for the connection details; the card says when software is connected.
+**In testing.** The Cube speaks the network pattern protocols that calibration software uses (Resolve, PGenerator and UPGCI), for Calman, HCFR, DisplayCAL and ColourSpace. Checked with protocol test tools; not yet confirmed with each program. Open **Calibration software and LUTs** for the connection details; the card says when software is connected.
 
 ## Test patterns
 **Test patterns** shows ramps, windows, average-light patches, black and white clipping and single-pixel 4K checks, in BT.709 or BT.2020, SDR and HDR, through your settings. Press **Show**, then **Stop**.
