@@ -5,6 +5,8 @@
 - **ADB debugging** turned on on the Cube: **Settings › My Fire TV › Developer options**. (If Developer options is missing, open **Settings › My Fire TV › About** and click the Cube's name seven times.)
 
 > **Firmware matters.** The unlock only works on firmware up to the version it was made for (proven on PS7718.5826). A Cube that updates past that can't be unlocked. Prepare a new Cube **before it ever goes online** (next section).
+>
+> **Tesseract VP needs exactly PS7718.5826N** (kernel `5.4.125-ab35`), currently the newest build. A Cube that ships with **older** firmware has to reach 5826 first: check **Settings › My Fire TV › About**. If it shows an older PS7718 build, let it update online until it reads PS7718.5826, then block the update servers as below. The block is only there to stop builds newer than 5826.
 
 ## 1. Keep a new Cube from updating
 Before the Cube first connects to the internet, block Amazon's update servers on your router or Pi-hole:

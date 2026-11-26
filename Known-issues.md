@@ -14,6 +14,7 @@ Last updated for Stable **20261126-920300e**.
 - **Sharpening, debanding and 4K-to-1080p downscaling** aren't in yet: the hardware can't run them at full quality, so they stay out until it can.
 
 ## Installing
+- **"This Cube runs kernel 5.4.125-ab20…"** (or another `ab` number): the Cube is on older Fire OS. Tesseract VP needs PS7718.5826N (kernel `ab35`). Update Fire OS to 5826, root again if needed, then install. See [Installing](Installing).
 - **Windows SmartScreen** warns about Tesseract-VP-Setup.exe because the installer is new and not code-signed. Choose **More info › Run anyway**.
 - **The unlock** only works on firmware up to the version it was made for. Prepare a new Cube before it ever updates ([[Installing]]).
 
