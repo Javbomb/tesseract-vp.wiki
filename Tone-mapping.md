@@ -1,5 +1,5 @@
 HDR films are mastered for screens far brighter than most projectors and many TVs. Tesseract VP measures every frame and gives it its own curve, so the film fits your screen's real peak:
-- **Shadows and mid-tones are kept close to the master.** The work goes mostly into the light your screen can't show. Punch and Depth add contrast on top, to taste.
+- **1:1 wherever it can be.** A scene that fits your screen is shown 1:1, as mastered. One that doesn't is compressed to fit, as gently as possible: as much of the picture as it can stays 1:1, and the rest, mid-tones included when the scene is far brighter than your screen, is brought down smoothly. Punch and Depth add contrast on top, to taste.
 - **Highlights roll off smoothly** toward your screen's peak, and colours are held to their hue as they are brought in.
 - **Look-ahead:** films are measured several frames before they are shown, so a scene cut gets the right curve on the frame it happens.
 - **Protected streams too:** Netflix, Disney+ and other DRM video are measured in the video hardware, ahead of the screen.
