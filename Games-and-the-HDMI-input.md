@@ -9,5 +9,8 @@ The Cube's HDMI input takes a console or another player, and Tesseract VP tone m
 Settings: control page, **Input & Output › HDMI input** and **EDID**.
 
 ## Limits
-- HDR10 and SDR in. Dolby Vision and HLG from a console aren't supported.
+- Up to 4K60, up to 12-bit, 4:2:0 optional: the EDID builder sets what the source is offered.
+- SDR and HDR10 in, tone mapped live. HDR10+ isn't offered, so sources send plain HDR10.
+- **Dolby Vision as LLDV** (EDID › Dolby Vision › LLDV): the source maps Dolby Vision, FEL included if it rebuilds it, to the LLDV peak you choose (400 to 4000 nits) and sends PQ, which Tesseract VP tone maps like HDR10. Built, not yet tested with a real Dolby Vision source: please report how it goes.
+- **Full Dolby Vision** (EDID › Dolby Vision › Dolby Vision to projector) is passed straight to a Dolby Vision display, which maps it itself. Full, display-led Dolby Vision can't be tone mapped by Tesseract VP: it is tunnelled for the display's own Dolby Vision engine. LLDV is the route through Tesseract VP's tone mapping.
 - The Cube's HDMI output can't carry variable refresh rate (VRR).
