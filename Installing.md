@@ -43,6 +43,8 @@ Or go step by step, under **Or, step by step**:
 3. **Back up**: the unlock factory-resets the Cube, so this saves your apps, their data and (if you tick it) your app logins. Backups go to **Documents › Tesseract VP › backups**. **Restart the Cube after this backup.**
 4. **Unlock and root this Cube**: read the final warning and confirm. Never run the unlock twice. With **Install Tesseract VP automatically** ticked, Setup waits while you finish the Fire OS setup, then installs as soon as root is ready.
 
+During the unlock, the unlock tool prints some red lines of its own (such as `PHYSICAL_ENDPOINT_FAIL` or `HARD_POWER_REQUIRED=YES`). They're expected. What counts is Setup's line **Root confirmed; the unlock script ran**, after which the Cube resets by itself and restarts once more on its own.
+
 ### After the factory reset
 The Cube starts a fresh Fire OS setup. Common snags:
 - **The remote won't pair:** hold **Left + Back + Menu** together for about 12 s, re-seat the batteries, then hold **Home** for about 10 s. Or finish setup with the Fire TV phone app.
