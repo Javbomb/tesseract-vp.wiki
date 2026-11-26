@@ -25,3 +25,6 @@ The current Stable release is **20261126**: [download it](https://github.com/Jav
 - [[Troubleshooting]]
 - [[Known issues|Known-issues]]
 - [Report a problem](https://github.com/Javbomb/tesseract-vp/issues/new/choose)
+
+## Credits
+Tesseract VP builds on the Fire TV Cube community: **Pro-me3us** and the XDA community for the unlock, **djnice** for the Dolby Vision FEL work and **signde** for its Cube 3 port, Kodi FEL and the Fire TV AV research behind the audio module. Full credits: [README](https://github.com/Javbomb/tesseract-vp#credits).

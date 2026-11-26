@@ -1,5 +1,5 @@
 ## Lossless audio
-Tesseract VP sends **Dolby TrueHD Atmos, DTS-HD Master Audio and DTS:X** to your AV receiver untouched, bitstreamed. Dolby Atmos from Netflix and Disney+ (Dolby Digital Plus) reaches the receiver as Atmos. It is built in: nothing else to install, and it updates with Tesseract VP.
+Tesseract VP sends **Dolby TrueHD Atmos, DTS-HD Master Audio and DTS:X** to your AV receiver untouched, bitstreamed. Dolby Atmos from Netflix and Disney+ (Dolby Digital Plus) reaches the receiver as Atmos. It is built in: nothing else to install, and it updates with Tesseract VP. The audio module is Tesseract VP's own, [open source under MIT](https://github.com/Javbomb/tesseract-vp/tree/main/audio), with thanks to signde, whose Fire TV AV research showed how it could be done on the Cube 3.
 
 To set it up, in Tesseract VP Setup:
 1. **Lossless audio › Lossless audio passthrough**. If an older separate audio module is installed, Setup can remove it for you.
