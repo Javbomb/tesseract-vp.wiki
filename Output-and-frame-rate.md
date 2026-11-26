@@ -18,7 +18,9 @@ Everything here is on the control page under **Input & Output**.
 - **Upscaling** (1080p and smaller to 4K): Lanczos 4 by default; Lanczos 3, Bicubic, Soft and the super-scaler are there too. It runs in the video hardware.
 - **Chroma upsampling:** smooth, for 4K films' colour.
 - **Kodi colour upgrade:** rebuilds full 4:4:4 colour for Kodi's 1080p and smaller films on the Cube's GPU.
-- **Kodi 4K upscaler (Nightly):** with the colour upgrade on, Kodi's 1080p SDR films up to 30 fps are upscaled to 4K on the GPU: Lanczos 4 with anti-ringing, then edge smoothing and edge-guided colour. **Upscaling 4K**: Edge steps (default), Lanczos 4 or Off; **Colour 4K**: Guided (default) or Lanczos 4. Everything else keeps the hardware upscaler.
+- **Kodi 4K upscaler (Nightly, off by default):** Kodi's 1080p SDR films up to 30 fps upscaled to 4K on the GPU, with no ringing, edge steps and colour taken straight to 4K. **Upscaling 4K**: Edge steps, Lanczos 4 or Off (the default for now); **Colour 4K**: Guided (default) or Lanczos 4. It needs the Kodi colour upgrade on. Geometry correction takes priority over it. Everything else keeps the hardware scaler.
+- **Kodi sharpening and debanding:** with the colour upgrade on, light, medium or strong sharpening and low or high debanding, off by default.
+- **Downscaling:** Sharp, Balanced (Fire OS's own) or Soft, for uncompressed sources such as the HDMI input.
 
 ![The same settings on the Cube's own full-screen page, worked with the remote](images/tv-output.jpg)
 
