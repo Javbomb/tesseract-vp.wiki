@@ -14,7 +14,8 @@ Last updated for Stable **20261126-920300e**.
 - **Sharpening, debanding and 4K-to-1080p downscaling** aren't in yet: the hardware can't run them at full quality, so they stay out until it can.
 
 ## Installing
-- **"This Cube runs kernel 5.4.125-ab20…"** (or another `ab` number): the Cube is on older Fire OS. Tesseract VP needs PS7718.5826N (kernel `ab35`). Update Fire OS to 5826, root again if needed, then install. See [Installing](Installing).
+- **"This Cube runs kernel 5.4.125-ab20…"** (or another `ab` number) or **"This Cube needs Fire OS PS7718.5826N"**: the Cube is unlocked but on older Fire OS. Tesseract VP needs PS7718.5826N (kernel `ab35`). **New Cube › Download the PS7718.5826 update** gets Amazon's full update. Flash it in TWRP as the unlock thread's update steps describe, flash Magisk again, then install. See [Installing](Installing).
+- **"This Cube runs PS7718.xxxx. Let it update online…"**: a Cube that isn't unlocked yet is on older Fire OS. Let it update online until **Settings › My Fire TV › About** shows PS7718.5826, allowing Amazon's update hosts if you blocked them, then block them and run **Check and prepare** again. Never unlock it on older firmware.
 - **Windows SmartScreen** warns about Tesseract-VP-Setup.exe because the installer is new and not code-signed. Choose **More info › Run anyway**.
 - **The unlock** only works on firmware up to the version it was made for. Prepare a new Cube before it ever updates ([[Installing]]).
 

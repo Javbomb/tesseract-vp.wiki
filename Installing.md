@@ -6,7 +6,9 @@
 
 > **Firmware matters.** The unlock only works on firmware up to the version it was made for (proven on PS7718.5826). A Cube that updates past that can't be unlocked. Prepare a new Cube **before it ever goes online** (next section).
 >
-> **Tesseract VP needs exactly PS7718.5826N** (kernel `5.4.125-ab35`), currently the newest build. A Cube that ships with **older** firmware has to reach 5826 first: check **Settings › My Fire TV › About**. If it shows an older PS7718 build, let it update online until it reads PS7718.5826, then block the update servers as below. The block is only there to stop builds newer than 5826.
+> **Tesseract VP needs exactly PS7718.5826N** (kernel `5.4.125-ab35`), currently the newest build. A Cube that ships with **older** firmware has to reach 5826 first: check **Settings › My Fire TV › About**. If it shows an older PS7718 build, let it update online until it reads PS7718.5826, then block the update servers as below. The block is only there to stop builds newer than 5826. **Check and prepare** stops on older firmware and says this too, and turns Amazon's update apps back on if an earlier run had turned them off.
+>
+> **Already unlocked on older firmware?** Install stops with *This Cube needs Fire OS PS7718.5826N*. Use **New Cube › Download the PS7718.5826 update**: it downloads Amazon's official full update (867 MB, MD5-checked) into **Documents › Tesseract VP › firmware**. Flash it yourself in TWRP, following the update steps in the [unlock thread](https://xdaforums.com/t/unlock-magisk-twrp-firetv-3nd-gen-cube-gazelle-ps7718.4800530/), and flash Magisk again before restarting. Then press **Install**. Setup never flashes firmware for you.
 
 ## 1. Keep a new Cube from updating
 Before the Cube first connects to the internet, block Amazon's update servers on your router or Pi-hole:
@@ -40,7 +42,7 @@ Setup runs the community unlock by Pro-me3us. The unlock is a third-party tool a
 The simplest way is the button at the top of Setup, **New Cube › Set up a new Cube: backup, unlock and install**. It runs every step below in order, with your choices for the launcher, Amazon extras and display set once at the start.
 
 Or go step by step, under **Or, step by step**:
-1. **Check and prepare**: checks the model, firmware and free space.
+1. **Check and prepare**: checks the model, firmware and free space. It stops on firmware older or newer than PS7718.5826, before anything is unlocked.
 2. **Put the unlock files on the Cube.**
 3. **Back up**: the unlock factory-resets the Cube, so this saves your apps, their data and (if you tick it) your app logins. Backups go to **Documents › Tesseract VP › backups**. **Restart the Cube after this backup.**
 4. **Unlock and root this Cube**: read the final warning and confirm. Never run the unlock twice. With **Install Tesseract VP automatically** ticked, Setup waits while you finish the Fire OS setup, then installs as soon as root is ready.
