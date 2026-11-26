@@ -1,6 +1,7 @@
 Last updated for Stable **20261126-920300e**.
 
 ## Fixed
+- **Setup's Back up stopped on a brand-new Cube** ("The /sdcard copy came back empty"). Fixed in Setup from 26 November midday: download Tesseract-VP-Setup.exe again.
 - **Green lines on video below 4K** (the start of Netflix and Disney+ films, menu trailers, Netflix HD streams), in builds before 20261126-920300e. Fixed: update to the current Stable.
 
 ## Being worked on
