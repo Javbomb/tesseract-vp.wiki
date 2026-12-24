@@ -14,9 +14,9 @@ Last updated for Stable **20261126-920300e**.
 - **Sharpening, debanding and 4K-to-1080p downscaling** aren't in yet: the hardware can't run them at full quality, so they stay out until it can.
 
 ## Installing
-- **"This Cube runs kernel 5.4.125-ab20…"** (or another `ab` number) or **"This Cube needs Fire OS PS7718.5826N or PS7711.5272N"**: the Cube is unlocked but on an older Fire OS than those. Tesseract VP needs PS7718.5826N (kernel `ab35`), or PS7711.5272N (kernel `ab20`; PS7669, PS7685 and PS7699 also report `ab20` but differ). **New Cube › Download the PS7718.5826 update** gets Amazon's full update. Flash it in TWRP as the unlock thread's update steps describe, flash Magisk again, then install. See [Installing](Installing).
-- **"This Cube runs PS77xx.xxxx; Tesseract VP runs on PS7718.5826N or PS7711.5272N. Don't unlock it, and don't update it online…"**: a Cube that isn't unlocked yet is on an older Fire OS than those. Don't update it online: an update can install a newer Fire OS that closes the unlock for good. Keep Amazon's update hosts blocked and follow the [XDA unlock guide's](https://xdaforums.com/t/unlock-magisk-twrp-firetv-3nd-gen-cube-gazelle-ps7718.4800530/) own instructions for that firmware. Never unlock it on older firmware.
-- **Windows SmartScreen** warns about Tesseract-VP-Setup.exe because the installer is new and not code-signed. Choose **More info › Run anyway**.
-- **The unlock** only works on firmware up to the version it was made for. Prepare a new Cube before it ever updates ([[Installing]]).
+- **Fire OS PS7719 and newer can't be unlocked.** Block Amazon's updates before a new Cube is plugged in. [[Installing]] shows how.
+- **An older Fire OS than PS7718.5826** is fine. Setup brings the Cube to PS7718.5826 after the unlock, or with **New Cube › Update to PS7718.5826** if it's already unlocked.
+- **Windows, Norton and other virus scanners** may stop Setup or remove the unlock file. [[Installing]] says what to do.
+- **Setup stopped with a message?** See [If Setup stops](Installing#if-setup-stops).
 
 Found something not listed? [Open an issue](https://github.com/Javbomb/tesseract-vp/issues/new/choose).

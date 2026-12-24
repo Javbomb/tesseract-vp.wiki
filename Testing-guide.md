@@ -1,7 +1,7 @@
 Thank you for testing Tesseract VP. This page lists what is most useful to try. Report anything odd as an [issue](https://github.com/Javbomb/tesseract-vp/issues/new/choose); one issue per problem helps.
 
 ## Before you start
-- Install the **Stable** release ([[Installing]]) and set the five settings in [[Your first film|Your-first-film]].
+- Install Tesseract VP ([[Installing]]) and set the five settings in [[Your first film|Your-first-film]].
 - Note your **display**, **AV receiver** and how they're connected. Almost every report needs them.
 - The version is under **Profiles › Updates** on the control page.
 
